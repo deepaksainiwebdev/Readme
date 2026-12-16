@@ -29,4 +29,4 @@ Coming Soon! Working on practical projects to strengthen my development skills.
 
 ### 🔗 Connect With Me
 
-- LinkedIn: www.linkedin.com/in/deepak-saini-data
+- LinkedIn: www.linkedin.com/in/deepaksaini-webdev

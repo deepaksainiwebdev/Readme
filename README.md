@@ -1,32 +1,54 @@
 Hi, I'm Deepak Saini 👋
 
-☕ Aspiring Java Full Stack Developer
+Aspiring Full Stack Web Developer
 
-I'm passionate about software development and building modern web applications.
+I'm passionate about web development and continuously learning modern technologies to build useful and scalable web applications.
 
-Currently, I'm focusing on Java programming, backend development, databases and frontend technologies.
+Currently, I'm strengthening my frontend development skills and working towards becoming a MERN Stack Developer.
 
-💻 Technologies I'm Learning
+💻 Technical Skills & Learning Roadmap
 
-- Programming: Java, JavaScript
-- Frontend: HTML5, CSS3, JavaScript
-- Backend: Core Java, Spring Boot
-- Database: MySQL
-- ORM: Hibernate / JPA
-- Tools: Git, GitHub, Maven, IntelliJ IDEA
+Frontend Development
+- HTML5
+- CSS3
+- JavaScript
+- React.js
 
-🎯 Areas of Interest
+Backend Development
+- Node.js
+- Express.js
 
-- Java Full Stack Development
-- Backend Development
-- REST API Development
-- Database Management
-- Software Engineering
+Database
+- MongoDB
+
+Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+
+📚 Currently Learning
+
+- HTML5, CSS3 & JavaScript
+- Responsive Web Design
+- Git & GitHub
+
+🎯 Goals
+
+- Master frontend and backend development
+- Learn the MERN Stack
+- Build real-world web applications
+- Develop scalable SaaS products
+- Continuously improve programming skills
 
 🚀 Projects
 
-Coming Soon! Working on practical projects to strengthen my development skills.
+Currently learning and building practical projects to strengthen my development skills.
 
-### 🔗 Connect With Me
+More projects coming soon!
+
+🤝 Connect With Me
 
 - LinkedIn: www.linkedin.com/in/deepaksaini-webdev
+
+Learn | Build | Improve | Grow 🚀
+
